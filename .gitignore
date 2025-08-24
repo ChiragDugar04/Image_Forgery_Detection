@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings folder
+.vscode/
+
+# Python local env variables
+*.env
+
+# MacOS files
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Model files (optional, if you don’t want to include large models)
+*.h5
+*.keras
+*.hdf5
+
+# TensorFlow SavedModel directory (optional)
+saved_model/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Ignore data folders if large (adjust as needed)
+data/
+CASIA2_ELA/
+CASIA2/
